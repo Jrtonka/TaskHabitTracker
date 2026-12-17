@@ -9,7 +9,7 @@ public class CsvStorage {
         this.filePath = filePath;
     }
 
-    // Synchronized so threads don't write/read the file at the exact same time
+
     public synchronized void save(List<Item> items) {
         try (PrintWriter writer = new PrintWriter(new FileWriter(filePath))) {
             for (Item item : items) {

@@ -6,7 +6,7 @@ public class Main {
         TrackerService service = new TrackerService(storage);
         Scanner scanner = new Scanner(System.in);
 
-        // Simple background Runnable thread (like your concurrency slide)
+        
         Runnable reminderTask = () -> {
             try {
                 while (true) {
